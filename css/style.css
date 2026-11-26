@@ -1,0 +1,187 @@
+:root {
+    scrollbar-gutter: auto !important;
+    --color-orange: #ff5605;
+    --color-yellow: #fff9ec;
+    --color-white: #ffffff;
+    --color-bg: #fefbea;
+    --color-hover-red: #fb2c36;
+    --color-list-orange: #ff6900;
+    --color-card-btn: rgb(255, 238, 212);
+    --color-card-btn-hover: #fcbe3777;
+    --color-gradient-start: #ff7636;
+    --color-gradient-end: #fb2c36;
+    --color-border-light: rgba(0, 0, 0, 0.06);
+    --color-recipe-border: #ffedd4;
+    --color-tab-active: #ff4d00;
+    --color-stats-1: #ffedd4;
+    --color-stats-2: #dbeafe;
+    --color-stats-3: #fef9c2;
+    --color-stats-4: #ffe2e2;
+    --color-stats-5: #dbfce7;
+    --color-stats-6: #fce7f3;
+    --color-stats-bg: #f9fafb;
+    --color-tips-bg: #fffbeb;
+    --color-tips-border: #ffb900;
+    --dark-grey:grey;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-bg);
+    overflow-x: hidden;
+}
+.nav-i a i.fa-solid {
+    color: #4b5563 !important;
+}
+.nav-link:hover {
+    background-color: transparent !important;
+    box-shadow: none !important;
+
+}
+.nav-link:hover i {
+    color: var(--color-hover-red) !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+.nav-container {
+    width: 1230px;
+    max-width: 100%;
+    margin-inline: auto;
+}
+.ingredients-inner {
+    background-color: var(--color-yellow);
+}
+.ingredient-divider {
+    border: 0;
+    border-top: 1px solid var(--color-border-light);
+    margin: 20px 4px !important;
+    opacity: 1;
+}
+.logo-bg {
+    background-color: var(--color-orange);
+}
+.no-list {
+    background-color: var(--color-list-orange);
+    color: var(--color-white);
+}
+.card-btn {
+    background-color: var(--color-card-btn) !important;
+    border: none !important;
+}
+
+.card-btn:hover {
+    background-color: var(--color-card-btn-hover) !important;
+}
+.btn-try {
+    background: linear-gradient(135deg, var(--color-gradient-start), var(--color-gradient-end)) !important;
+}
+
+.recpie-card {
+    margin-inline: auto;
+    width: 100% !important;
+    max-width: 1230px !important;
+    box-sizing: border-box;
+    overflow-y: auto;
+    border: var(--color-recipe-border) 0.5px solid;
+    background-color: var(--color-white);
+    max-height: 750px;
+}
+
+.recpie-img-section {
+    flex: 0 0 40%;
+    max-width: 40%;
+}
+
+.recpie-details {
+    flex: 0 0 60%;
+    max-width: 60%;
+}
+
+.recpie-img {
+    width: 100%;
+    min-height: 750px;
+    object-fit: cover;
+}
+.tab-box {
+    max-height: 410px;
+    overflow-y: auto;
+}
+
+.nav-tabs {
+    border-bottom: 1px solid var(--color-border-light) !important;
+    box-shadow: none !important;
+    padding-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+
+.nav-tabs .nav-link {
+    border: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    outline: none;
+    margin-bottom: 0;
+}
+
+.nav-tabs .nav-link.active {
+    background: transparent;
+    color: var(--color-tab-active);
+    border-bottom-color: var(--color-tab-active);
+}
+
+nav {
+    background-color: var(--color-white);
+}
+
+.stats-1 {
+    background-color: var(--color-stats-1) !important;
+}
+.stats-2 {
+    background-color: var(--color-stats-2) !important;
+}
+.stats-3 {
+    background-color: var(--color-stats-3) !important;
+}
+.stats-4 {
+    background-color: var(--color-stats-4) !important;
+}
+.stats-5 {
+    background-color: var(--color-stats-5) !important;
+}
+.stats-6 {
+    background-color: var(--color-stats-6) !important;
+}
+.stats-bg {
+    background-color: var(--color-stats-bg) !important;
+}
+.tips {
+    background-color: var(--color-tips-bg) !important;
+    border-color: var(--color-tips-border);
+}
+@media (max-width: 767.98px) {
+    .recpie-card {
+        max-width: 100%;
+    }
+    .recpie-img-section, .recpie-details {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .recpie-img {
+       width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    }
+
+    .nav-tabs {
+        max-width: 100%;
+    }
+
+    .tab-nav {
+        font-size: 12px !important;
+    }
+}
