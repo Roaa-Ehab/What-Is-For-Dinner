@@ -48,15 +48,15 @@
 
     <section class="container">
         <div class="recpie-container container-fluid w-90 px-0 py-7 mt-3">
-            <div class="recpie-card shadow-xl d-flex flex-column md:flex-row justify-content-center bg-body rounded-9">
+            <div id="recpie-card" class="recpie-card shadow-xl d-flex flex-column md:flex-row justify-content-center bg-body rounded-9">
 
                 <div class="recpie-img-section col-12 md:col-6 position-relative">
-                    <img id="recipeImg" class="recpie-img object-fit-cover" src="Images/padThai.png" alt="Pad Thai">
+                    <img id="recpieImg" class="recpie-img object-fit-cover" src="Images/padThai.png" alt="Pad Thai">
 
                     <div class="position-absolute bg-white top-0 start-0 m-7 px-5 py-3 rounded-pill bg-body">
                         <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
                         <strong class="fs-md fg-black" id="rating">4.8</strong>
-                        <small class="fs-md fg-secondary" id="reviews fs-md fg-secondary">(445 reviews)</small>
+                        <small class="fs-md fg-secondary" id="reviews">(445 reviews)</small>
                     </div>
 
                     <div class="position-absolute bg-white bottom-0 start-0 end-0 mx-7 mb-6 px-2 py-5 d-flex rounded bg-body shadow-sm">
@@ -139,7 +139,7 @@
                         <div class="tab-content tab-box my-4 rounded-4">
                             <div class="tab-pane show active" id="ingredients" role="tabpanel">
                                 <div class="ingredients-inner p-4 rounded-7 overflow-y-auto">
-                                    <ol class="mb-5 list-unstyled d-flex flex-column gap-6 py-3 px-4">
+                                    <ol id="ingredient-list"class=" mb-5 list-unstyled d-flex flex-column gap-6 py-3 px-4">
                                         <li>
                                             <span class="me-3 no-list badge badge-primary badge-pill">1</span>
                                             <span id="ingredient-1 " class="fg-black">200g rice noodles</span>
@@ -182,7 +182,7 @@
 
                             <div class="tab-pane" id="instructions" role="tabpanel">
                                 <div class="p-4 rounded-7 overflowy-auto">
-                                    <ol class="mb-0 list-unstyled d-flex flex-column gap-6">
+                                    <ol id="instruction-list" class="mb-0 list-unstyled d-flex flex-column gap-6">
                                         <li class="d-flex align-items-center">
                                             <span class="me-3 fs-lg fw-bold no-list badge badge-primary px-6 py-5 rounded-8">1</span>
                                             <span id="instruction-1"class="fg-black">Soak rice noodles in warm water for 30 minutes. Drain and set aside.</span>
@@ -285,8 +285,8 @@
                             </div>
 
                             <div class="tab-pane" id="chief-tips" role="tabpanel">
-                                <div class="d-flex flex-column gap-5">
-                                    <div class="tips border-0 border-start border-5 d-flex align-items-center border-warning rounded-5 alert alert-warning" role="alert">
+                                <div id="chief-tip" class="d-flex flex-column gap-5">
+                                    <div class="mt-3 tips border-0 border-start border-5 d-flex align-items-center border-warning rounded-5 alert alert-warning" role="alert">
                                         <i class="fa-solid fa-circle-check" style="color: rgb(225, 113, 0);"></i>
                                         <span id="tip-1" class="fg-3">Don't oversoak noodles or they'll be mushy</span>
                                     </div>
@@ -309,7 +309,7 @@
 
                     <div class="d-flex flex-column mt-auto">
                         <hr class="ingredient-divider mt-5">
-                        <button id="random-recipe" type="button" class="random-recpie btn-try border-0 theme-primary btn-solid btn-styled py-4 px-5 mt-2 align-self-start">
+                        <button id="random-recipe" onclick="randomRecpie()" type="button" class="random-recpie btn-try border-0 theme-primary btn-solid btn-styled py-4 px-5 mt-2 align-self-start">
                             <i class="fa-solid fa-arrows-rotate" style="color: rgb(255, 255, 255);"></i>
                             Try Another Recpie
                         </button>

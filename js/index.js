@@ -1,3 +1,4 @@
+
 const recipes = [
   {
     name: "Pad Thai",
@@ -29,32 +30,14 @@ const recipes = [
       "Add scrambled eggs and bean sprouts. Toss everything together.",
       "Serve topped with crushed peanuts, lime wedges, and cilantro."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "540 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "32g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "62g"
-      },
-      {
-        name: "Fat",
-        amount: "16g"
-      },
-      {
-        name: "Fiber",
-        amount: "4g"
-      },
-      {
-        name: "Sodium",
-        amount: "1120mg"
-      }
-    ],
+    nutrition: {
+      calories: "540 kcal",
+      protein: "32g",
+      carbohydrates: "62g",
+      fat: "16g",
+      fiber: "4g",
+      sodium: "1120mg"
+    },
     cheifTips: [
       "Don't oversoak noodles or they'll be mushy",
       "Cook on high heat for authentic wok flavor",
@@ -92,32 +75,14 @@ const recipes = [
       "Stir in fresh spinach and cook until wilted.",
       "Serve hot over basmati rice or with naan bread."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "380 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "14g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "48g"
-      },
-      {
-        name: "Fat",
-        amount: "16g"
-      },
-      {
-        name: "Fiber",
-        amount: "12g"
-      },
-      {
-        name: "Sodium",
-        amount: "480mg"
-      }
-    ],
+    nutrition: {
+      calories: "380 kcal",
+      protein: "14g",
+      carbohydrates: "48g",
+      fat: "16g",
+      fiber: "12g",
+      sodium: "480mg"
+    },
     cheifTips: [
       "Add vegetables in order of cooking time needed",
       "Adjust curry powder amount to taste",
@@ -155,32 +120,14 @@ const recipes = [
       "Top final layer with béchamel, mozzarella, and parmesan cheese.",
       "Bake for 45 minutes until golden and bubbly. Let rest 10 minutes before serving."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "680 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "42g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "58g"
-      },
-      {
-        name: "Fat",
-        amount: "28g"
-      },
-      {
-        name: "Fiber",
-        amount: "6g"
-      },
-      {
-        name: "Sodium",
-        amount: "920mg"
-      }
-    ],
+    nutrition: {
+      calories: "680 kcal",
+      protein: "42g",
+      carbohydrates: "58g",
+      fat: "28g",
+      fiber: "6g",
+      sodium: "920mg"
+    },
     cheifTips: [
       "Make bolognese sauce a day ahead for better flavor",
       "Don't skip the resting time after baking",
@@ -218,32 +165,14 @@ const recipes = [
       "Simmer for 15-20 minutes until vegetables are tender and sauce has thickened.",
       "Stir in fresh Thai basil leaves. Serve hot with jasmine rice."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "420 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "26g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "22g"
-      },
-      {
-        name: "Fat",
-        amount: "26g"
-      },
-      {
-        name: "Fiber",
-        amount: "5g"
-      },
-      {
-        name: "Sodium",
-        amount: "890mg"
-      }
-    ],
+    nutrition: {
+      calories: "420 kcal",
+      protein: "26g",
+      carbohydrates: "22g",
+      fat: "26g",
+      fiber: "5g",
+      sodium: "890mg"
+    },
     cheifTips: [
       "Adjust spice level by using more or less curry paste",
       "Add vegetables in stages based on cooking time needed",
@@ -279,32 +208,14 @@ const recipes = [
       "Top with remaining parmesan shavings and anchovies if using.",
       "Serve immediately with lemon wedges and fresh black pepper."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "320 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "12g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "18g"
-      },
-      {
-        name: "Fat",
-        amount: "22g"
-      },
-      {
-        name: "Fiber",
-        amount: "3g"
-      },
-      {
-        name: "Sodium",
-        amount: "680mg"
-      }
-    ],
+    nutrition: {
+      calories: "320 kcal",
+      protein: "12g",
+      carbohydrates: "18g",
+      fat: "22g",
+      fiber: "3g",
+      sodium: "680mg"
+    },
     cheifTips: [
       "Use cold, crisp lettuce for best texture",
       "Make homemade croutons for better flavor",
@@ -342,32 +253,14 @@ const recipes = [
       "Return chicken to wok, add bell peppers and sauce. Toss for 2 minutes.",
       "Serve immediately over steamed rice or noodles."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "320 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "34g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "18g"
-      },
-      {
-        name: "Fat",
-        amount: "12g"
-      },
-      {
-        name: "Fiber",
-        amount: "5g"
-      },
-      {
-        name: "Sodium",
-        amount: "840mg"
-      }
-    ],
+    nutrition: {
+      calories: "320 kcal",
+      protein: "34g",
+      carbohydrates: "18g",
+      fat: "12g",
+      fiber: "5g",
+      sodium: "840mg"
+    },
     cheifTips: [
       "Cut all ingredients before starting to cook",
       "Keep heat high for authentic stir-fry texture",
@@ -379,7 +272,7 @@ const recipes = [
     name: "Greek Moussaka",
     description: "Traditional layered eggplant casserole with lamb",
     rating: "4.8",
-    review: "234 reviews",
+    review: "(234 reviews)",
     prepTime: "30 min",
     cookTime: "60 min",
     servings: "4 people",
@@ -405,32 +298,14 @@ const recipes = [
       "Layer in baking dish: eggplant, meat sauce, eggplant, meat sauce. Top with béchamel and parmesan.",
       "Bake for 45 minutes until golden. Let rest 15 minutes before serving."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "580 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "36g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "32g"
-      },
-      {
-        name: "Fat",
-        amount: "32g"
-      },
-      {
-        name: "Fiber",
-        amount: "8g"
-      },
-      {
-        name: "Sodium",
-        amount: "820mg"
-      }
-    ],
+    nutrition: {
+      calories: "580 kcal",
+      protein: "36g",
+      carbohydrates: "32g",
+      fat: "32g",
+      fiber: "8g",
+      sodium: "820mg"
+    },
     cheifTips: [
       "Salt eggplant to remove bitterness",
       "Don't skip the resting time - it helps set the layers",
@@ -467,32 +342,14 @@ const recipes = [
       "Arrange quinoa in bowls. Top with tomatoes, cucumber, onion, and olives.",
       "Sprinkle with feta cheese and fresh parsley. Drizzle with tahini dressing."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "480 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "18g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "58g"
-      },
-      {
-        name: "Fat",
-        amount: "20g"
-      },
-      {
-        name: "Fiber",
-        amount: "10g"
-      },
-      {
-        name: "Sodium",
-        amount: "540mg"
-      }
-    ],
+    nutrition: {
+      calories: "480 kcal",
+      protein: "18g",
+      carbohydrates: "58g",
+      fat: "20g",
+      fiber: "10g",
+      sodium: "540mg"
+    },
     cheifTips: [
       "Rinse quinoa well to remove bitter coating",
       "Let quinoa cool before adding fresh ingredients",
@@ -529,32 +386,14 @@ const recipes = [
       "Toast burger buns lightly on the grill or in a pan.",
       "Assemble burgers with lettuce, tomato, onion, pickles, and your favorite sauce."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "650 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "38g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "42g"
-      },
-      {
-        name: "Fat",
-        amount: "35g"
-      },
-      {
-        name: "Fiber",
-        amount: "2g"
-      },
-      {
-        name: "Sodium",
-        amount: "920mg"
-      }
-    ],
+    nutrition: {
+      calories: "650 kcal",
+      protein: "38g",
+      carbohydrates: "42g",
+      fat: "35g",
+      fiber: "2g",
+      sodium: "920mg"
+    },
     cheifTips: [
       "Don't press down on burgers while cooking - keeps them juicy",
       "Make indent in center to prevent burger from puffing up",
@@ -591,32 +430,14 @@ const recipes = [
       "Return shredded pork to slow cooker, mix with BBQ sauce.",
       "Serve on toasted buns with coleslaw on top."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "620 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "48g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "52g"
-      },
-      {
-        name: "Fat",
-        amount: "22g"
-      },
-      {
-        name: "Fiber",
-        amount: "3g"
-      },
-      {
-        name: "Sodium",
-        amount: "1180mg"
-      }
-    ],
+    nutrition: {
+      calories: "620 kcal",
+      protein: "48g",
+      carbohydrates: "52g",
+      fat: "22g",
+      fiber: "3g",
+      sodium: "1180mg"
+    },
     cheifTips: [
       "Use pork shoulder for best results - it stays moist",
       "Let pork rest before shredding for juicier meat",
@@ -654,32 +475,14 @@ const recipes = [
       "Return shrimp to pan, add cooked pasta and toss. Add pasta water if needed.",
       "Garnish with parsley, lemon zest, and serve immediately."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "520 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "36g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "54g"
-      },
-      {
-        name: "Fat",
-        amount: "18g"
-      },
-      {
-        name: "Fiber",
-        amount: "3g"
-      },
-      {
-        name: "Sodium",
-        amount: "620mg"
-      }
-    ],
+    nutrition: {
+      calories: "520 kcal",
+      protein: "36g",
+      carbohydrates: "54g",
+      fat: "18g",
+      fiber: "3g",
+      sodium: "620mg"
+    },
     cheifTips: [
       "Don't overcook shrimp - they cook very quickly",
       "Use good quality white wine for best flavor",
@@ -716,32 +519,14 @@ const recipes = [
       "Spread tomato sauce, add torn mozzarella pieces, and drizzle with olive oil.",
       "Bake for 10-12 minutes until crust is golden. Top with fresh basil and parmesan."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "580 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "24g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "68g"
-      },
-      {
-        name: "Fat",
-        amount: "22g"
-      },
-      {
-        name: "Fiber",
-        amount: "4g"
-      },
-      {
-        name: "Sodium",
-        amount: "920mg"
-      }
-    ],
+    nutrition: {
+      calories: "580 kcal",
+      protein: "24g",
+      carbohydrates: "68g",
+      fat: "22g",
+      fiber: "4g",
+      sodium: "920mg"
+    },
     cheifTips: [
       "Use a pizza stone for crispier crust",
       "Don't overload with toppings - less is more",
@@ -778,32 +563,14 @@ const recipes = [
       "Top with teriyaki chicken and steamed vegetables.",
       "Garnish with sesame seeds and green onions. Serve hot."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "540 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "42g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "58g"
-      },
-      {
-        name: "Fat",
-        amount: "14g"
-      },
-      {
-        name: "Fiber",
-        amount: "4g"
-      },
-      {
-        name: "Sodium",
-        amount: "1240mg"
-      }
-    ],
+    nutrition: {
+      calories: "540 kcal",
+      protein: "42g",
+      carbohydrates: "58g",
+      fat: "14g",
+      fiber: "4g",
+      sodium: "1240mg"
+    },
     cheifTips: [
       "Use chicken thighs for juicier meat",
       "Make homemade teriyaki sauce for better flavor control",
@@ -839,32 +606,14 @@ const recipes = [
       "Remove skillet from heat. Quickly pour in egg mixture while tossing pasta vigorously. Add reserved pasta water as needed to create a creamy sauce.",
       "Serve immediately with extra cheese and black pepper on top. Enjoy your authentic carbonara!"
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "520 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "28g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "62g"
-      },
-      {
-        name: "Fat",
-        amount: "18g"
-      },
-      {
-        name: "Fiber",
-        amount: "3g"
-      },
-      {
-        name: "Sodium",
-        amount: "680mg"
-      }
-    ],
+    nutrition: {
+      calories: "520 kcal",
+      protein: "28g",
+      carbohydrates: "62g",
+      fat: "18g",
+      fiber: "3g",
+      sodium: "680mg"
+    },
     cheifTips: [
       "Use room temperature eggs for a smoother sauce consistency",
       "Work quickly when mixing eggs with hot pasta to avoid scrambling",
@@ -902,32 +651,14 @@ const recipes = [
       "Flip salmon and pour honey garlic sauce over the top. Cook for another 4-5 minutes.",
       "Garnish with sesame seeds and sliced green onions. Serve with steamed vegetables or rice."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "380 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "35g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "28g"
-      },
-      {
-        name: "Fat",
-        amount: "14g"
-      },
-      {
-        name: "Fiber",
-        amount: "0g"
-      },
-      {
-        name: "Sodium",
-        amount: "720mg"
-      }
-    ],
+    nutrition: {
+      calories: "380 kcal",
+      protein: "35g",
+      carbohydrates: "28g",
+      fat: "14g",
+      fiber: "0g",
+      sodium: "720mg"
+    },
     cheifTips: [
       "Don't overcook salmon - it should be slightly pink in the center",
       "Use wild-caught salmon for best flavor and nutrition",
@@ -965,32 +696,14 @@ const recipes = [
       "Stir in coconut cream and remaining yogurt. Add chicken back to the pan.",
       "Simmer for 15 minutes until sauce thickens. Garnish with cilantro and serve with rice."
     ],
-    nutrition: [
-      {
-        name: "Calories",
-        amount: "450 kcal"
-      },
-      {
-        name: "Protein",
-        amount: "38g"
-      },
-      {
-        name: "Carbohydrates",
-        amount: "24g"
-      },
-      {
-        name: "Fat",
-        amount: "22g"
-      },
-      {
-        name: "Fiber",
-        amount: "4g"
-      },
-      {
-        name: "Sodium",
-        amount: "760mg"
-      }
-    ],
+    nutrition: {
+      calories: "450 kcal",
+      protein: "38g",
+      carbohydrates: "24g",
+      fat: "22g",
+      fiber: "4g",
+      sodium: "760mg"
+    },
     cheifTips: [
       "Marinate chicken overnight for deeper flavor",
       "Use full-fat coconut cream for richest sauce",
@@ -1000,57 +713,254 @@ const recipes = [
   }
 ];
 
+var oldValue;
+  var randomIndex;
 function randomRecpie(){
-    const randomIndex = Math.floor(Math.random() * recipes.length);
-    return recipes[randomIndex];
+    
+    while(randomIndex==oldValue){
+      randomIndex=Math.floor(Math.random()*recipes.length);   
+    }
+     oldValue = randomIndex;
+     var ingrid="";
+     for(var i=1;i<recipes[randomIndex].ingredients.length;i++){
+        ingrid+=` <li>
+                                            <span class="me-3 no-list badge badge-primary badge-pill">${i}</span>
+                                            <span id="ingredient-1 " class="fg-black">${recipes[randomIndex].ingredients[i]}</span>
+                                        </li>`;
+     }
 
+     var instruct='';
+     for(var i=0 ;i<recipes[randomIndex].instructions.length;i++){
+        instruct+=` <li class="d-flex align-items-center">
+                                            <span class="me-3 fs-lg fw-bold no-list badge badge-primary px-6 py-5 rounded-8">${i+1}</span>
+                                            <span id="instruction-1"class="fg-black">${recipes[randomIndex].instructions[i]}</span>
+                                        </li>`;
+     }
+    var chiefTip = '';
+
+for (var i = 0; i < recipes[randomIndex].cheifTips.length; i++) {
+    chiefTip += `<div class="tips border-0 border-start border-5 d-flex align-items-center border-warning rounded-5 alert alert-warning" role="alert">
+        <i class="fa-solid fa-circle-check" style="color: rgb(225, 113, 0);"></i>
+        <span class="fg-3">${recipes[randomIndex].cheifTips[i]}</span>
+    </div>`;
+}
+//     document.getElementById('recpie-card').innerHTML=`
+//     <div class="recpie-img-section col-12 md:col-6 position-relative">
+//                     <img id="recipeImg" class="recpie-img object-fit-cover" src="${recipes[randomIndex].image}" alt="Pad Thai">
+
+//                     <div class="position-absolute bg-white top-0 start-0 m-7 px-5 py-3 rounded-pill bg-body">
+//                         <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+//                         <strong class="fs-md fg-black" id="rating">${recipes[randomIndex].rating}</strong>
+//                         <small class="fs-md fg-secondary" id="reviews fs-md fg-secondary">${recipes[randomIndex].review}</small>
+//                     </div>
+
+//                     <div class="position-absolute bg-white bottom-0 start-0 end-0 mx-7 mb-6 px-2 py-5 d-flex rounded bg-body shadow-sm">
+//                         <div class="d-flex flex-row justify-content-around align-items-center w-100 py-2 px-2">
+//                             <div class="prep-time lh-1 text-center d-flex flex-column">
+//                                 <i class="fa-solid fs-lg fa-clock mb-2" style="color: rgb(225, 113, 0);"></i>
+//                                 <p class="mb-1 text-muted fs-sm fg-secondary">Prep Time</p>
+//                                 <h6 id="prepTime" class="fs-md fg-black fw-bold mb-0">${recipes[randomIndex].prepTime}</h6>
+//                             </div>
+
+//                             <div class="prep-time lh-1 text-center d-flex flex-column">
+//                                 <i class="fa-solid fs-lg fa-fire-burner mb-2" style="color:#fb2c36;"></i>
+//                                 <p class="mb-1 text-muted fs-sm fg-secondary">Cook Time</p>
+//                                 <h6 id="cookTime" class="fs-md fw-bold fg-black mb-0">${recipes[randomIndex].cookTime}</h6>
+//                             </div>
+
+//                             <div class="prep-time lh-1 text-center d-flex flex-column">
+//                                 <i class="fa-solid fs-lg fa-users mb-2" style="color:#2b7fff;"></i>
+//                                 <p class="mb-1 text-muted fs-sm fg-secondary">Servings</p>
+//                                 <h6 id="serving" class="fs-md fw-bold fg-black mb-0">${recipes[randomIndex].servings}</h6>
+//                             </div>
+//                         </div>
+//                     </div>
+//                 </div>
+
+//                 <div class="recpie-details col-12 md:col-6 p-10 d-flex flex-column">
+//                     <div>
+//                         <div class="d-flex justify-content-end gap-2 mb-2 md:d-none">
+//                             <button type="button" class="card-btn saved-btn btn-icon theme-primary btn-solid" aria-label="Save">
+//                                 <i class="fa-solid fa-bookmark" style="color: rgb(225, 113, 0);"></i>
+//                             </button>
+//                             <button type="button" class="card-btn share-btn btn-icon theme-primary btn-solid" aria-label="Share">
+//                                 <i class="fa-solid fa-share-nodes" style="color: rgb(225, 113, 0);"></i>
+//                             </button>
+//                         </div>
+
+//                         <div>
+//                             <span id="difficulty" class="badge badge-subtle bg-success bg-20 theme-success">${recipes[randomIndex].diffculty}</span>
+//                             <span id="cuisine" class="badge badge-subtle bg-primary bg-20 theme-primary mx-2">${recipes[randomIndex].cusine}</span>
+//                         </div>
+
+//                         <div class="d-flex flex-column md:flex-row justify-content-between align-items-start gap-3 mt-2">
+//                             <h3 id="recpie-name" class="fw-bold fg-black fs-2xl">${recipes[randomIndex].name}</h3>
+
+//                             <div class="d-none md:d-flex gap-2">
+//                                 <button type="button" class="card-btn saved-btn btn-icon theme-primary btn-solid" aria-label="Save">
+//                                     <i class="fa-solid fa-bookmark" style="color: rgb(225, 113, 0);"></i>
+//                                 </button>
+//                                 <button type="button" class="card-btn share-btn btn-icon theme-primary btn-solid" aria-label="Share">
+//                                     <i class="fa-solid fa-share-nodes" style="color: rgb(225, 113, 0);"></i>
+//                                 </button>
+//                             </div>
+//                         </div>
+
+//                         <p id="recpie-desc" class="fs-lg fg-secondary">${recipes[randomIndex].description}</p>
+
+//                         <ul class=" nav nav-tabs nav-fill flex-nowrap w-100" role="tablist">
+//                             <li class=" nav-item" role="presentation">
+//                                 <button class="tab-nav fg-3 nav-link active px-1 py-2 md:fs-md text-nowrap" data-bs-toggle="tab" data-bs-target="#ingredients" type="button" role="tab">
+//                                     <i class="fa-solid fa-list-check "></i> Ingredients
+//                                 </button>
+//                             </li>
+//                             <li class="nav-item" role="presentation">
+//                                 <button class="tab-nav fg-3 nav-link px-1 py-2 md:fs-md text-nowrap" data-bs-toggle="tab" data-bs-target="#instructions" type="button" role="tab">
+//                                     <i class="fa-solid fa-book-open"></i> Instructions
+//                                 </button>
+//                             </li>
+//                             <li class="nav-item" role="presentation">
+//                                 <button class="tab-nav fg-3 nav-link px-1 py-2 md:fs-md text-nowrap" data-bs-toggle="tab" data-bs-target="#nutrition" type="button" role="tab">
+//                                     <i class="fa-solid fa-chart-pie"></i> Nutrition
+//                                 </button>
+//                             </li>
+//                             <li class="nav-item" role="presentation">
+//                                 <button class="tab-nav fg-3 nav-link px-1 py-2 md:fs-md text-nowrap" data-bs-toggle="tab" data-bs-target="#chief-tips" type="button" role="tab">
+//                                     <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+//                                 </button>
+//                             </li>
+//                         </ul>
+
+//                         <div class="tab-content tab-box my-4 rounded-4">
+//                             <div class="tab-pane show active" id="ingredients" role="tabpanel">
+//                                 <div class="ingredients-inner p-4 rounded-7 overflow-y-auto">
+//                                     <ol class="mb-5 list-unstyled d-flex flex-column gap-6 py-3 px-4">
+//                                        ${ingrid}
+                                       
+//                                     </ol>
+//                                 </div>
+//                             </div>
+
+//                             <div class="tab-pane" id="instructions" role="tabpanel">
+//                                 <div class="p-4 rounded-7 overflowy-auto">
+//                                     <ol class="mb-0 list-unstyled d-flex flex-column gap-6">
+//                                        ${instruct}
+                                        
+//                                     </ol>
+//                                 </div>
+//                             </div>
+
+//                             <div class="tab-pane" id="nutrition" role="tabpanel">
+//                                 <div class="p-4 rounded-7 overflowy-auto">
+//                                     <ol class="row mb-0 list-unstyled g-4">
+//                                         <li class="col-12 md:col-6">
+//                                             <div class="stats-bg d-flex align-items-center justify-content-between gap-3 px-5 py-7 rounded bg-body shadow-sm h-100">
+//                                                 <div>
+//                                                     <span class="stats-1 me-3 no-list badge rounded px-4 py-4">
+//                                                         <i class="fa-solid fs-md fa-fire" style="color: rgb(225, 113, 0);"></i>
+//                                                     </span>
+//                                                     <span id="nutrition-name-1"class="fg-4 fw-bold">Calories</span>
+//                                                 </div>
+//                                                 <p id="nutrition-amount-1" class="mb-0 fg-black fw-bolder ">${recipes[randomIndex].nutrition.calories}</p>
+//                                             </div>
+//                                         </li>
+//                                         <li class="col-12 md:col-6">
+//                                             <div class="stats-bg d-flex align-items-center justify-content-between gap-3 px-5 py-7 rounded bg-body shadow-sm h-100">
+//                                                 <div>
+//                                                     <span class="stats-2 me-3 no-list badge badge-primary rounded px-3 py-4">
+//                                                         <i class="fa-solid fg-primary fs-md fa-dumbbell"></i>
+//                                                     </span>
+//                                                     <span id="nutrition-name-2"class="fg-4 fw-bold">Protein</span>
+//                                                 </div>
+//                                                 <p id="nutrition-amount-2" class="fg-black fw-bolder mb-0">${recipes[randomIndex].nutrition.protein}</p>
+//                                             </div>
+//                                         </li>
+//                                         <li class="col-12 md:col-6">
+//                                             <div class="stats-bg d-flex align-items-center justify-content-between gap-3 px-5 py-7 rounded bg-body shadow-sm h-100">
+//                                                 <div>
+//                                                     <span class="stats-3 me-3 no-list badge badge-primary rounded px-4 py-4">
+//                                                         <i class="fa-solid fs-md fg-warning fa-wheat-awn"></i>
+//                                                     </span>
+//                                                     <span id="nutrition-name-3"class="fg-4 fw-bold">Carbohydrates</span>
+//                                                 </div>
+//                                                 <p id="nutrition-amount-3" class="fg-black fw-bolder mb-0">${recipes[randomIndex].nutrition.carbohydrates}</p>
+//                                             </div>
+//                                         </li>
+//                                         <li class="col-12 md:col-6">
+//                                             <div class="stats-bg d-flex align-items-center justify-content-between gap-3 px-5 py-7 rounded bg-body shadow-sm h-100">
+//                                                 <div>
+//                                                     <span class="stats-4 me-3 no-list badge badge-primary rounded px-4 py-4">
+//                                                         <i class="fa-solid fs-md fg-danger fa-droplet"></i>
+//                                                     </span>
+//                                                     <span id="nutrition-name-4"class="fg-4 fw-bold">Fat</span>
+//                                                 </div>
+//                                                 <p id="nutrition-amount-4" class="fg-black fw-bolder mb-0">${recipes[randomIndex].nutrition.fat}</p>
+//                                             </div>
+//                                         </li>
+//                                         <li class="col-12 md:col-6">
+//                                             <div class="stats-bg d-flex align-items-center justify-content-between gap-3 px-5 py-7 rounded bg-body shadow-sm h-100">
+//                                                 <div>
+//                                                     <span class="stats-5 me-3 no-list badge badge-primary rounded px-4 py-4">
+//                                                         <i class="fa-solid fs-md fg-success fa-seedling"></i>
+//                                                     </span>
+//                                                     <span id="nutrition-name-5"class="fg-4 fw-bold">Fiber</span>
+//                                                 </div>
+//                                                 <p id="nutrition-amount-5" class="fg-black fw-bolder mb-0">${recipes[randomIndex].nutrition.fiber}</p>
+//                                             </div>
+//                                         </li>
+//                                         <li class="col-12 md:col-6">
+//                                             <div class="stats-bg d-flex align-items-center justify-content-between gap-3 px-5 py-7 rounded bg-body shadow-sm h-100">
+//                                                 <div>
+//                                                     <span class="stats-6 me-3 no-list badge badge-primary rounded px-4 py-4">
+//                                                         <i class="fa-solid fs-md fa-cube" style="color: rgb(169, 0, 92);"></i>
+//                                                     </span>
+//                                                     <span id="nutrition-name-6"class="fg-4 fw-bold">Sodium</span>
+//                                                 </div>
+//                                                 <p id="nutrition-amount-6" class="fg-black fw-bolder mb-0">${recipes[randomIndex].nutrition.sodium}</p>
+//                                             </div>
+//                                         </li>
+//                                     </ol>
+//                                 </div>
+//                             </div>
+
+//                             <div class="tab-pane" id="chief-tips" role="tabpanel">
+//                                 <div class="d-flex flex-column gap-5">
+//                                    ${chiefTip}
+//                                 </div>
+//                             </div>
+//                         </div>
+//                     </div>
+
+//                     <div class="d-flex flex-column mt-auto">
+//                         <hr class="ingredient-divider mt-5">
+// <button id="random-recipe" onclick="randomRecpie()" type="button" class="random-recpie btn-try border-0 theme-primary btn-solid btn-styled py-4 px-5 mt-2 align-self-start">
+//                             <i class="fa-solid fa-arrows-rotate" style="color: rgb(255, 255, 255);"></i>
+//                             Try Another Recpie
+//                         </button>
+//                     </div>
+//                 </div>
+    
+//     `;
+    
+   document.getElementById("recpieImg").src=recipes[randomIndex].image;
+document.getElementById("rating").innerHTML=recipes[randomIndex].rating;
+document.getElementById("nutrition-amount-1").innerHTML=recipes[randomIndex].nutrition.calories;
+document.getElementById("nutrition-amount-2").innerHTML=recipes[randomIndex].nutrition.protein;
+document.getElementById("nutrition-amount-3").innerHTML=recipes[randomIndex].nutrition.carbohydrates;
+document.getElementById("nutrition-amount-4").innerHTML=recipes[randomIndex].nutrition.fat;
+document.getElementById("nutrition-amount-5").innerHTML=recipes[randomIndex].nutrition.fiber;
+document.getElementById("nutrition-amount-6").innerHTML=recipes[randomIndex].nutrition.sodium;
+document.getElementById("reviews").innerHTML=recipes[randomIndex].review;
+document.getElementById("prepTime").innerHTML=recipes[randomIndex].prepTime;
+document.getElementById("cookTime").innerHTML=recipes[randomIndex].cookTime;
+document.getElementById("serving").innerHTML=recipes[randomIndex].servings;
+document.getElementById("difficulty").innerHTML=recipes[randomIndex].diffculty;
+document.getElementById("cuisine").innerHTML=recipes[randomIndex].cusine;
+document.getElementById("recpie-name").innerHTML=recipes[randomIndex].name;
+document.getElementById("recpie-desc").innerHTML=recipes[randomIndex].description;
+document.getElementById("ingredient-list").innerHTML=ingrid;
+document.getElementById("instruction-list").innerHTML = instruct;
+document.getElementById("chief-tip").innerHTML=chiefTip;
 
 }
 
-function showRecpie(recpie){
-document.getElementById("recpie-name").innerHTML=recpie.name;
-document.getElementById("recpie-desc").innerHTML=recpie.description;
-document.getElementById("prepTime").innerHTML=recpie.prepTime;
-document.getElementById("cookTime").innerHTML=recpie.cookTime;
-document.getElementById("serving").innerHTML=recpie.servings;
-document.getElementById("difficulty").innerHTML=recpie.diffculty;
-document.getElementById("cuisine").innerHTML=recpie.cusine;
-document.getElementById("rating").innerHTML=recpie.rating;
-document.getElementById("reviews").innerHTML=recpie.review;
-document.getElementById("recipeImg").src = recpie.image;
-
-}
-
-function showIngredients(recipe) {
-    recipe.ingredients.forEach(function(ingredient, index) {
-        document.getElementById(`ingredient-${index + 1}`).innerHTML = ingredient;
-    });
-}
-
-function showInstructions(recipe) {
-    recipe.instructions.forEach(function(instruction, index) {
-        document.getElementById(`instruction-${index + 1}`).innerHTML = instruction;
-    });
-}
-function showNutrition(recipe) {
-    recipe.nutrition.forEach(function(item, index) {
-        document.getElementById(`nutrition-name-${index + 1}`).innerHTML = item.name;
-        document.getElementById(`nutrition-amount-${index + 1}`).innerHTML = item.amount;
-    });
-}
-
-function showTips(recipe) {
-    recipe.cheifTips.forEach(function(tip, index) {
-        document.getElementById(`tip-${index + 1}`).innerHTML = tip;
-    });
-}
-function showRandomRecipe() {
-    const recipe = randomRecpie();
-
-    showRecpie(recipe);
-    showIngredients(recipe);
-    showInstructions(recipe);
-    showTips(recipe);
-    showNutrition(recipe);
-}
-document.getElementById("random-recipe").addEventListener("click", showRandomRecipe);
